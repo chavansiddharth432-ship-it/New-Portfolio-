@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduSpark Coaching Centre | Learn Technology. Build Skills.</title>
+  <meta name="description" content="EduSpark Coaching Centre offers practical, career-oriented training in Cloud Computing, AI, Business Intelligence, AI/ML, IoT, Cyber Security and Web Development." />
+
+  <!-- Google Fonts: Space Grotesk for headings, Inter for body text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ HEADER / NAVIGATION ============ -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+
+      <a href="#home" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="30" height="30">
+            <path d="M17.5 2 6 18h8.5L14.5 30 26 14h-8.5L17.5 2Z" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-name">EduSpark</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About Us</a></li>
+          <li><a href="#domains" class="nav-link">IT Domains</a></li>
+          <li><a href="#courses" class="nav-link">Courses</a></li>
+          <li><a href="#why" class="nav-link">Why EduSpark</a></li>
+          <li><a href="#contact" class="nav-link">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <!-- Hamburger button, visible only on small screens -->
+      <button class="hamburger" id="hamburgerBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO SECTION ============ -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+
+        <div class="hero-copy">
+          <h1 class="hero-title">
+            EduSpark Coaching Centre
+          </h1>
+          <p class="hero-tagline">Learn Technology. Build Skills. Shape Your Future.</p>
+          <p class="hero-desc">
+            EduSpark provides practical, career-oriented training in modern IT technologies.
+            Every course is built around real tools, real projects and real hiring needs, so
+            you leave with skills you can actually use on the job.
+          </p>
+          <div class="hero-actions">
+            <a href="#domains" class="btn btn-primary">Explore IT Domains</a>
+            <a href="#contact" class="btn btn-outline">Contact Us</a>
+          </div>
+
+          <ul class="hero-stats">
+            <li><strong>7</strong><span>IT domains taught</span></li>
+            <li><strong>100%</strong><span>Project-based learning</span></li>
+            <li><strong>1:1</strong><span>Career mentorship</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <!-- Network graphic: 7 domain nodes connected to a central EduSpark node -->
+          <svg viewBox="0 0 500 500" class="network-svg">
+            <g class="network-lines">
+              <line x1="250" y1="250" x2="250" y2="70"/>
+              <line x1="250" y1="250" x2="390" y2="138"/>
+              <line x1="250" y1="250" x2="426" y2="290"/>
+              <line x1="250" y1="250" x2="328" y2="412"/>
+              <line x1="250" y1="250" x2="172" y2="412"/>
+              <line x1="250" y1="250" x2="74" y2="290"/>
+              <line x1="250" y1="250" x2="109" y2="138"/>
+            </g>
+            <g class="network-nodes">
+              <circle cx="250" cy="70" r="16" style="--accent:#1F6FEB"/>
+              <circle cx="390" cy="138" r="16" style="--accent:#7A5AF8"/>
+              <circle cx="426" cy="290" r="16" style="--accent:#0EA5A0"/>
+              <circle cx="328" cy="412" r="16" style="--accent:#1D8A5E"/>
+              <circle cx="172" cy="412" r="16" style="--accent:#E0932B"/>
+              <circle cx="74" cy="290" r="16" style="--accent:#D6455A"/>
+              <circle cx="109" cy="138" r="16" style="--accent:#3562C9"/>
+              <circle class="network-center" cx="250" cy="250" r="34"/>
+            </g>
+          </svg>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============ ABOUT US SECTION ============ -->
+    <section class="about" id="about">
+      <div class="container about-inner">
+        <div class="section-heading">
+          <h2>About EduSpark Coaching Centre</h2>
+        </div>
+        <div class="about-grid">
+          <p class="about-lead">
+            EduSpark Coaching Centre trains students and early-career professionals in the
+            technologies that IT companies are hiring for right now. We were built on a simple
+            idea: technology is best learned by using it, not by memorising it.
+          </p>
+          <div class="about-points">
+            <p>
+              Our programs focus on practical learning, hands-on projects and industry-relevant
+              skills across seven core IT domains. Instead of long theory sessions, every module
+              is paired with exercises, tools and mini-projects that mirror what you'd actually
+              do in a job.
+            </p>
+            <p>
+              Alongside technical training, we support career development through mentorship,
+              interview preparation and guidance on choosing the right domain for your goals —
+              so you finish the program ready to apply, not just certified.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ IT DOMAINS SECTION ============ -->
+    <section class="domains" id="domains">
+      <div class="container">
+        <div class="section-heading">
+          <h2>IT Domains We Teach</h2>
+          <p>Seven technology domains, each taught with hands-on tools and real projects.</p>
+        </div>
+
+        <div class="domain-grid">
+
+          <!-- 1. Cloud Computing -->
+          <article class="domain-card" style="--accent:#1F6FEB" data-domain="cloud-computing">
+            <div class="domain-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M7 18a4.5 4.5 0 0 1-.5-8.98A5.5 5.5 0 0 1 17.2 8.02 4 4 0 0 1 17 16H7Z"/>
+              </svg>
+            </div>
+            <h3>Cloud Computing</h3>
+            <p class="domain-desc">Design, deploy and manage infrastructure the way modern companies run their products.</p>
+            <ul class="domain-skills">
+              <li>AWS</li><li>Microsoft Azure</li><li>Cloud Infrastructure</li><li>DevOps Basics</li>
+            </ul>
+            <button class="btn btn-domain" data-target="cloud-computing">Explore Domain</button>
+          </article>
+
+          <!-- 2. Artificial Intelligence -->
+          <article class="domain-card" style="--accent:#7A5AF8" data-domain="artificial-intelligence">
+            <div class="domain-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3a3 3 0 0 0-3 3v.2A3.5 3.5 0 0 0 7 9.5v.2A3 3 0 0 0 6 15a3 3 0 0 0 2 2.8V19a3 3 0 0 0 6 0v-1.2A3 3 0 0 0 16 6.2V6a3 3 0 0 0-3-3Z"/>
+                <path d="M9 9.7h6M8.5 14.8h7"/>
+              </svg>
+            </div>
+            <h3>Artificial Intelligence (AI)</h3>
+            <p class="domain-desc">Understand how intelligent systems are built and where they're changing everyday work.</p>
+            <ul class="domain-skills">
+              <li>AI Fundamentals</li><li>Generative AI</li><li>AI Applications</li><li>Intelligent Systems</li>
+            </ul>
+            <button class="btn btn-domain" data-target="artificial-intelligence">Explore Domain</button>
+          </article>
+
+          <!-- 3. Business Intelligence -->
+          <article class="domain-card" style="--accent:#0EA5A0" data-domain="business-intelligence">
+            <div class="domain-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 20V10M10 20V4M16 20v-7M20 20H4"/>
+              </svg>
+            </div>
+            <h3>Business Intelligence (BI)</h3>
+            <p class="domain-desc">Turn raw business data into dashboards and decisions leadership can act on.</p>
+            <ul class="domain-skills">
+              <li>Data Visualization</li><li>Power BI</li><li>Business Analytics</li><li>Data-Driven Decisions</li>
+            </ul>
+            <button class="btn btn-domain" data-target="business-intelligence">Explore Domain</button>
+          </article>
+
+          <!-- 4. AI & Machine Learning -->
+          <article class="domain-card" style="--accent:#1D8A5E" data-domain="ai-ml">
+            <div class="domain-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="8" y="8" width="8" height="8" rx="1.2"/>
+                <path d="M12 2v4M12 18v4M2 12h4M18 12h4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M19.1 4.9l-2.8 2.8M7.7 16.3l-2.8 2.8"/>
+              </svg>
+            </div>
+            <h3>AI &amp; Machine Learning</h3>
+            <p class="domain-desc">Go beyond the basics into the models and math behind predictive systems.</p>
+            <ul class="domain-skills">
+              <li>Python</li><li>Machine Learning</li><li>Deep Learning</li><li>Predictive Models</li>
+            </ul>
+            <button class="btn btn-domain" data-target="ai-ml">Explore Domain</button>
+          </article>
+
+          <!-- 5. Internet of Things -->
+          <article class="domain-card" style="--accent:#E0932B" data-domain="iot">
+            <div class="domain-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="2.2"/>
+                <path d="M8.3 8.3a5.2 5.2 0 0 0 0 7.4M15.7 8.3a5.2 5.2 0 0 1 0 7.4M5.3 5.3a9.6 9.6 0 0 0 0 13.4M18.7 5.3a9.6 9.6 0 0 1 0 13.4"/>
+              </svg>
+            </div>
+            <h3>Internet of Things (IoT)</h3>
+            <p class="domain-desc">Connect physical devices to software and make sense of real-world data as it happens.</p>
+            <ul class="domain-skills">
+              <li>Sensors</li><li>Connected Devices</li><li>IoT Systems</li><li>Real-Time Monitoring</li>
+            </ul>
+            <button class="btn btn-domain" data-target="iot">Explore Domain</button>
+          </article>
+
+          <!-- 6. Cyber Security -->
+          <article class="domain-card" style="--accent:#D6455A" data-domain="cyber-security">
+            <div class="domain-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3 5 6v5.5c0 4.2 2.9 7.4 7 8.5 4.1-1.1 7-4.3 7-8.5V6l-7-3Z"/>
+                <path d="m9.5 12 1.8 1.8L15 10"/>
+              </svg>
+            </div>
+            <h3>Cyber Security</h3>
+            <p class="domain-desc">Learn how systems get attacked, and how to defend them, before you're on the job.</p>
+            <ul class="domain-skills">
+              <li>Network Security</li><li>Ethical Hacking Basics</li><li>Security Awareness</li><li>Threat Detection</li>
+            </ul>
+            <button class="btn btn-domain" data-target="cyber-security">Explore Domain</button>
+          </article>
+
+          <!-- 7. Web Development -->
+          <article class="domain-card" style="--accent:#3562C9" data-domain="web-development">
+            <div class="domain-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5.5l-3 13"/>
+              </svg>
+            </div>
+            <h3>Web Development</h3>
+            <p class="domain-desc">Build the websites and interfaces people use every day, from layout to logic.</p>
+            <ul class="domain-skills">
+              <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Front-End Development</li>
+            </ul>
+            <button class="btn btn-domain" data-target="web-development">Explore Domain</button>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COURSES SECTION ============ -->
+    <section class="courses" id="courses">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Courses</h2>
+          <p>Structured programs for each domain, built around projects you can show employers.</p>
+        </div>
+
+        <div class="course-grid">
+
+          <article class="course-card" data-course="cloud-computing">
+            <div class="course-top">
+              <h3>Cloud Computing Career Track</h3>
+              <span class="duration">10 weeks</span>
+            </div>
+            <p>A hands-on introduction to cloud platforms, covering AWS and Azure fundamentals, storage, networking and basic DevOps practices.</p>
+          </article>
+
+          <article class="course-card" data-course="artificial-intelligence">
+            <div class="course-top">
+              <h3>Artificial Intelligence Foundations</h3>
+              <span class="duration">8 weeks</span>
+            </div>
+            <p>Explore how AI systems work, including generative AI tools and real applications across industries.</p>
+          </article>
+
+          <article class="course-card" data-course="business-intelligence">
+            <div class="course-top">
+              <h3>Business Intelligence &amp; Analytics</h3>
+              <span class="duration">8 weeks</span>
+            </div>
+            <p>Learn to build dashboards and reports in Power BI, and apply analytics to real business scenarios.</p>
+          </article>
+
+          <article class="course-card" data-course="ai-ml">
+            <div class="course-top">
+              <h3>AI &amp; Machine Learning Bootcamp</h3>
+              <span class="duration">12 weeks</span>
+            </div>
+            <p>An in-depth program covering Python, machine learning algorithms and deep learning fundamentals.</p>
+          </article>
+
+          <article class="course-card" data-course="iot">
+            <div class="course-top">
+              <h3>IoT Systems &amp; Applications</h3>
+              <span class="duration">8 weeks</span>
+            </div>
+            <p>Understand how sensors and connected devices work together, and build simple IoT monitoring projects.</p>
+          </article>
+
+          <article class="course-card" data-course="cyber-security">
+            <div class="course-top">
+              <h3>Cyber Security Essentials</h3>
+              <span class="duration">10 weeks</span>
+            </div>
+            <p>Cover network security, ethical hacking basics, and how organisations detect and respond to threats.</p>
+          </article>
+
+          <article class="course-card" data-course="web-development">
+            <div class="course-top">
+              <h3>Web Development Bootcamp</h3>
+              <span class="duration">12 weeks</span>
+            </div>
+            <p>Go from HTML and CSS basics to building complete, responsive websites with JavaScript.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHY CHOOSE EDUSPARK ============ -->
+    <section class="why" id="why">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Why Choose EduSpark</h2>
+        </div>
+
+        <div class="why-grid">
+
+          <div class="why-card">
+            <div class="why-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 3 8l9 5 9-5-9-5Z"/><path d="M7 12.5V17c0 1.5 2.5 3 5 3s5-1.5 5-3v-4.5"/></svg>
+            </div>
+            <h3>Practical Learning</h3>
+            <p>Every concept is paired with hands-on exercises, not just theory on a slide.</p>
+          </div>
+
+          <div class="why-card">
+            <div class="why-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="0.8" fill="currentColor"/></svg>
+            </div>
+            <h3>Industry-Relevant Skills</h3>
+            <p>Course content is built around what employers are actually hiring for right now.</p>
+          </div>
+
+          <div class="why-card">
+            <div class="why-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 3.5 20.5 9.5 9 21H3v-6L14.5 3.5Z"/><path d="m13 5 6 6"/></svg>
+            </div>
+            <h3>Project-Based Training</h3>
+            <p>You'll leave with real projects for your portfolio, not just a certificate.</p>
+          </div>
+
+          <div class="why-card">
+            <div class="why-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.3"/><path d="M5.5 20c0-3.6 2.9-6.2 6.5-6.2S18.5 16.4 18.5 20"/></svg>
+            </div>
+            <h3>Experienced Mentors</h3>
+            <p>Learn from instructors who have worked in the technologies they teach.</p>
+          </div>
+
+          <div class="why-card">
+            <div class="why-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M4.5 12h3M16.5 12h3"/><circle cx="12" cy="12" r="5"/></svg>
+            </div>
+            <h3>Career Guidance</h3>
+            <p>Get support with resumes, interviews and figuring out which domain fits you.</p>
+          </div>
+
+          <div class="why-card">
+            <div class="why-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.5" r="5"/><path d="m8.5 12.8-1.7 7.2 5.2-2.8 5.2 2.8-1.7-7.2"/></svg>
+            </div>
+            <h3>Certification</h3>
+            <p>Earn a certificate of completion to show for the skills you've built.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT SECTION ============ -->
+    <section class="contact" id="contact">
+      <div class="container contact-inner">
+
+        <div class="contact-form-wrap">
+          <div class="section-heading section-heading-left">
+            <h2>Get in Touch</h2>
+            <p>Tell us which domain interests you and we'll help you find the right course.</p>
+          </div>
+
+          <form id="contactForm" novalidate>
+
+            <div class="form-row">
+              <label for="studentName">Student Name</label>
+              <input type="text" id="studentName" name="studentName" placeholder="Your full name" required />
+              <span class="error-msg" id="err-studentName"></span>
+            </div>
+
+            <div class="form-row">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+              <span class="error-msg" id="err-email"></span>
+            </div>
+
+            <div class="form-row">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="10-digit phone number" required />
+              <span class="error-msg" id="err-phone"></span>
+            </div>
+
+            <div class="form-row">
+              <label for="domain">Select IT Domain</label>
+              <select id="domain" name="domain" required>
+                <option value="" disabled selected>Choose a domain</option>
+                <option value="cloud-computing">Cloud Computing</option>
+                <option value="artificial-intelligence">Artificial Intelligence (AI)</option>
+                <option value="business-intelligence">Business Intelligence (BI)</option>
+                <option value="ai-ml">AI &amp; Machine Learning</option>
+                <option value="iot">Internet of Things (IoT)</option>
+                <option value="cyber-security">Cyber Security</option>
+                <option value="web-development">Web Development</option>
+              </select>
+              <span class="error-msg" id="err-domain"></span>
+            </div>
+
+            <div class="form-row">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell us a bit about your background or goals" required></textarea>
+              <span class="error-msg" id="err-message"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-submit">Submit</button>
+
+            <p class="form-success" id="formSuccess" role="status"></p>
+
+          </form>
+        </div>
+
+        <aside class="contact-info">
+          <h3>Visit or reach us</h3>
+          <ul>
+            <li>
+              <span class="info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.1-7-11a7 7 0 0 1 14 0c0 4.9-7 11-7 11Z"/><circle cx="12" cy="10" r="2.4"/></svg>
+              </span>
+              <span>4th Floor, Tech Park Road, Pune, Maharashtra 411001, India</span>
+            </li>
+            <li>
+              <span class="info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h4l2 5-2.5 1.5a11 11 0 0 0 5 5L14 14l5 2v4a1.5 1.5 0 0 1-1.6 1.5A16 16 0 0 1 3 4.6 1.5 1.5 0 0 1 4 5Z"/></svg>
+              </span>
+              <span>+91 98765 43210</span>
+            </li>
+            <li>
+              <span class="info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="m4 6.5 8 6 8-6"/></svg>
+              </span>
+              <span>info@eduspark.example</span>
+            </li>
+          </ul>
+        </aside>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+
+      <div class="footer-brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="26" height="26">
+            <path d="M17.5 2 6 18h8.5L14.5 30 26 14h-8.5L17.5 2Z" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-name">EduSpark</span>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#domains">IT Domains</a>
+        <a href="#courses">Courses</a>
+        <a href="#why">Why EduSpark</a>
+        <a href="#contact">Contact Us</a>
+      </nav>
+
+      <div class="footer-social" aria-label="Social media links">
+        <a href="#" aria-label="LinkedIn">in</a>
+        <a href="#" aria-label="Instagram">ig</a>
+        <a href="#" aria-label="YouTube">yt</a>
+      </div>
+
+    </div>
+    <p class="footer-copy">© 2026 EduSpark Coaching Centre. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
